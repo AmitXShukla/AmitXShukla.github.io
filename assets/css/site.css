@@ -303,6 +303,12 @@ a.card.feature:hover { color: var(--bg); border-color: var(--accent); }
   .paper { box-shadow: none; border: 0; padding: 0; max-width: none; font-size: 11pt; }
   .paper a { border: 0 !important; text-decoration: none; }
   .paper h2 { margin-top: 18px; }
+  /* keep the cover letter on a single page */
+  .letter { font-size: 10.5pt; }
+  .letter p { margin: 0 0 10px; line-height: 1.55; }
+  .letter .date { margin: 16px 0 14px; }
+  .letter .sign-off { margin-top: 16px !important; }
+  .letter .sign-name { font-size: 19px !important; }
 }
 
 /* reveal */
